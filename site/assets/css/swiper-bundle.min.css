@@ -1,0 +1,90 @@
+/* Font Face Declaration for Swiper Icons */
+@font-face {
+    font-family: swiper-icons; /* Name of the font family */
+    src: url('data:application/font-woff;charset=utf-8;base64,...'); /* Base64 encoded font data */
+    font-weight: 400; /* Normal font weight */
+    font-style: normal; /* Normal font style */
+}
+
+/* Root Variables for Customization */
+:root {
+    --swiper-theme-color: #007aff; /* Default theme color for Swiper components */
+}
+
+/* Main Swiper Container */
+.swiper {
+    margin-left: auto; /* Center the swiper horizontally */
+    margin-right: auto; /* Center the swiper horizontally */
+    position: relative; /* Position relative for absolute positioning of children */
+    overflow: hidden; /* Hide overflow content */
+    list-style: none; /* Remove default list styles */
+    padding: 0; /* Remove default padding */
+    z-index: 1; /* Set stacking order */
+}
+
+/* Vertical Swiper Layout */
+.swiper-vertical > .swiper-wrapper {
+    flex-direction: column; /* Arrange slides in a column for vertical swiping */
+}
+
+/* Wrapper for Swiper Slides */
+.swiper-wrapper {
+    position: relative; /* Position relative for child elements */
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    z-index: 1; /* Set stacking order */
+    display: flex; /* Use flexbox for layout */
+    transition-property: transform; /* Enable transition for transform property */
+    box-sizing: content-box; /* Adjust box model */
+}
+
+/* Individual Swiper Slide */
+.swiper-slide {
+    flex-shrink: 0; /* Prevent shrinking of slides */
+    width: 100%; /* Full width of the container */
+    height: 100%; /* Full height of the container */
+    position: relative; /* Position relative for absolute positioning of children */
+    transition-property: transform; /* Enable transition for transform property */
+}
+
+/* Navigation Buttons (Next and Previous) */
+.swiper-button-next,
+.swiper-button-prev {
+    position: absolute; /* Position absolutely within the swiper */
+    top: 50%; /* Center vertically */
+    width: 27px; /* Width of the button */
+    height: 44px; /* Height of the button */
+    margin-top: -22px; /* Center the button vertically */
+    z-index: 10; /* Set stacking order */
+    cursor: pointer; /* Change cursor to pointer on hover */
+    display: flex; /* Use flexbox for alignment */
+    align-items: center; /* Center items vertically */
+    justify-content: center; /* Center items horizontally */
+    color: var(--swiper-navigation-color, var(--swiper-theme-color)); /* Set button color */
+}
+
+/* Pagination Container */
+.swiper-pagination {
+    position: absolute; /* Position absolutely within the swiper */
+    text-align: center; /* Center pagination text */
+    transition: .3s opacity; /* Smooth transition for opacity */
+    z-index: 10; /* Set stacking order */
+}
+
+/* Pagination Bullet Styles */
+.swiper-pagination-bullet {
+    width: 8px; /* Width of the bullet */
+    height: 8px; /* Height of the bullet */
+    display: inline-block; /* Display as inline block */
+    border-radius: 50%; /* Make bullets circular */
+    background: var(--swiper-pagination-bullet-inactive-color, #000); /* Inactive bullet color */
+    opacity: 0.2; /* Inactive bullet opacity */
+}
+
+/* Active Pagination Bullet Styles */
+.swiper-pagination-bullet-active {
+    opacity: 1; /* Full opacity for active bullet */
+    background: var(--swiper-pagination-color, var(--swiper-theme-color)); /* Active bullet color */
+}
+
+/* Additional styles for scrollbar, zoom, lazy loading, etc. can be added here */

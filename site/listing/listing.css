@@ -1,0 +1,141 @@
+/* General Styles */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f7f7f7;
+  margin: 0;
+  padding: 0;
+}
+
+.heading {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Box Container */
+.box-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Individual Box Styling */
+.box {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 30%;
+  max-width: 400px;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.box:hover {
+  transform: translateY(-10px);
+}
+
+/* Admin Section */
+.admin {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+}
+
+.admin h3 {
+  background-color: #b30009;
+  color: #fff;
+  font-size: 1.5rem;
+  padding: 10px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.admin div {
+  line-height: 1.2;
+}
+
+/* Thumbnail Section */
+.thumb {
+  position: relative;
+}
+
+.thumb img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.total-images,
+.type {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.type {
+  right: 70px;
+}
+
+/* Property Name */
+.name {
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding: 15px;
+}
+
+/* Location */
+.location {
+  padding: 0 15px;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* Flex Section */
+.flex {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+}
+
+.flex p {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* Button */
+.btn {
+  display: block;
+  text-align: center;
+  background-color: #ffd000;
+  color: #333;
+  margin: 15px;
+  padding: 10px;
+  border-radius: 5px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background-color: #ff9d00;
+  color: #fff;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .box {
+    width: 45%;
+  }
+}
+
+@media (max-width: 768px) {
+  .box {
+    width: 100%;
+  }
+}
